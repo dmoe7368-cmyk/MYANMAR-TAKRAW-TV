@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090b10">
+<title>MYANMAR TAKRAW TV</title>
+<style>
+:root{--bg:#090b10;--panel:#121722;--panel2:#171e2b;--gold:#e5b94f;--gold2:#ffda78;--muted:#9aa5b5;--line:#283142;--red:#ff4057}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#f5f6f8;font-family:Arial,"Noto Sans Myanmar",sans-serif;line-height:1.5}
+header{height:74px;display:flex;align-items:center;justify-content:space-between;padding:0 5%;border-bottom:1px solid var(--line);background:#0b0e14;position:sticky;top:0;z-index:10}
+.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:1px}.logo{width:42px;height:42px;border-radius:12px;background:linear-gradient(145deg,#ffe18a,#b27a1e);display:grid;place-items:center;color:#10131a;font-size:22px}
+.brand span small{display:block;color:var(--gold);font-size:10px;letter-spacing:3px}
+nav{display:flex;gap:7px;align-items:center;flex-wrap:wrap}button,.navbtn{border:0;cursor:pointer;font-weight:700;border-radius:9px;padding:10px 13px;background:transparent;color:#c5ccd7}.navbtn.active,.navbtn:hover{background:#242b39;color:var(--gold2)}
+.admin-btn{border:1px solid #705a2c;color:var(--gold2)}
+main{max-width:1200px;margin:auto;padding:28px 5% 70px}.hero{border:1px solid #3c3424;border-radius:20px;overflow:hidden;background:radial-gradient(ellipse at 80% 20%,#463719 0%,#1b1a17 35%,#111722 75%);padding:42px;display:grid;grid-template-columns:1.3fr .7fr;gap:20px;min-height:260px;align-items:center}
+.eyebrow{color:var(--gold);font-size:12px;font-weight:900;letter-spacing:3px}.hero h1{font-size:clamp(30px,5vw,52px);line-height:1.1;margin:12px 0}.hero p{color:#b9c0cb;max-width:600px}.hero-art{font-size:110px;text-align:center;filter:drop-shadow(0 12px 20px #0008)}
+.gold{color:var(--gold2)}.btn{background:linear-gradient(135deg,#f5d27a,#bd872d);color:#15130e;padding:12px 18px;border-radius:9px;border:0;font-weight:900;cursor:pointer}.btn.secondary{background:#242c3a;color:#f3f4f6;border:1px solid #394456}
+.section-head{display:flex;align-items:center;justify-content:space-between;margin:32px 0 14px}.section-head h2{font-size:20px;margin:0}.section-head span{color:var(--muted);font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:var(--panel);border:1px solid var(--line);border-radius:15px;overflow:hidden}.card-body{padding:16px}.thumb{height:145px;background:linear-gradient(135deg,#293343,#111722);display:grid;place-items:center;font-size:55px;position:relative}.badge{position:absolute;top:12px;left:12px;background:var(--red);color:white;font-size:10px;font-weight:900;padding:5px 9px;border-radius:5px;letter-spacing:1px}.badge.goldbadge{background:#57431e;color:#ffe09a}.card h3{margin:0 0 7px;font-size:16px}.muted{color:var(--muted);font-size:13px}.empty{padding:30px;text-align:center;color:var(--muted);background:var(--panel);border:1px dashed #3a4557;border-radius:14px}
+.page{display:none}.page.active{display:block}.player{background:#000;border:1px solid var(--line);border-radius:16px;overflow:hidden}.player video{width:100%;max-height:520px;display:block;background:#000;aspect-ratio:16/9}.player-note{padding:13px 16px;color:var(--muted);font-size:13px}
+.list{display:grid;gap:10px}.row{display:flex;justify-content:space-between;align-items:center;padding:15px;background:var(--panel);border:1px solid var(--line);border-radius:12px;gap:15px}
+.aboutbox{padding:25px;background:var(--panel);border:1px solid var(--line);border-radius:16px;color:#c5ccd7}
+.admin-layout{display:grid;grid-template-columns:240px 1fr;gap:18px}.admin-side,.admin-main{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:18px}.admin-side button{display:block;width:100%;text-align:left;margin:4px 0}.admin-side button.active{background:#282f3c;color:var(--gold2)}label{display:block;color:#c4ccd8;font-size:13px;margin:12px 0 5px}input,select,textarea{width:100%;background:#0b1018;border:1px solid #354052;color:white;padding:11px;border-radius:8px;font:inherit}textarea{min-height:75px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.admin-item{padding:12px;border:1px solid var(--line);border-radius:10px;margin-top:10px;display:flex;justify-content:space-between;gap:10px;align-items:center}.danger{background:#572632;color:#ffdce2}.tiny{font-size:11px;color:var(--muted)}footer{border-top:1px solid var(--line);padding:25px 5%;text-align:center;color:#788394;font-size:12px}
+@media(max-width:800px){header{height:auto;min-height:70px;padding:12px 4%;align-items:flex-start;gap:12px;flex-direction:column}nav{width:100%;overflow-x:auto;flex-wrap:nowrap}.navbtn{white-space:nowrap;padding:9px}.hero{grid-template-columns:1fr;padding:27px}.hero-art{display:none}.grid{grid-template-columns:1fr 1fr}.admin-layout{grid-template-columns:1fr}.formgrid{grid-template-columns:1fr}}
+@media(max-width:520px){main{padding:18px 4% 50px}.grid{grid-template-columns:1fr}.hero h1{font-size:34px}.row{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header>
+ <div class="brand"><div class="logo">⚽</div><span>MYANMAR TAKRAW TV<small>SEPAK TAKRAW • CHINLONE</small></span></div>
+ <nav>
+  <button class="navbtn active" data-page="home">Home</button><button class="navbtn" data-page="live">Live TV</button><button class="navbtn" data-page="replay">Replay</button><button class="navbtn" data-page="upcoming">Upcoming</button><button class="navbtn" data-page="results">Results</button><button class="navbtn" data-page="about">About</button><button class="navbtn admin-btn" data-page="admin">⚙ Admin</button>
+ </nav>
+</header>
+<main>
+<section id="home" class="page active">
+ <div class="hero"><div><div class="eyebrow">THE HOME OF MYANMAR TAKRAW</div><h1>မြန်မာ့ပိုက်ကျော်ခြင်း<br><span class="gold">အားကစားကမ္ဘာ</span></h1><p>Myanmar Sepak Takraw & Chinlone — Live matches, replays, fixtures and results in one place.</p><button class="btn" onclick="showPage('live')">▶ WATCH LIVE</button> <button class="btn secondary" onclick="showPage('upcoming')">UPCOMING MATCHES</button></div><div class="hero-art">🏐</div></div>
+ <div class="section-head"><h2>🔴 Live Now</h2><span>FREE TO WATCH</span></div><div id="home-live" class="grid"></div>
+ <div class="section-head"><h2>📅 Upcoming Matches</h2><span>Next fixtures</span></div><div id="home-upcoming" class="grid"></div>
+</section>
+<section id="live" class="page"><div class="section-head"><h2>🔴 LIVE TV</h2><span>Authorized broadcasts only</span></div><div id="live-content"></div></section>
+<section id="replay" class="page"><div class="section-head"><h2>🎬 Match Replay</h2><span>Watch again</span></div><div id="replay-content" class="grid"></div></section>
+<section id="upcoming" class="page"><div class="section-head"><h2>📅 Upcoming Matches</h2><span>Fixtures & schedule</span></div><div id="upcoming-content" class="list"></div></section>
+<section id="results" class="page"><div class="section-head"><h2>🏆 Match Results</h2><span>Latest results</span></div><div id="results-content" class="list"></div></section>
+<section id="about" class="page"><div class="section-head"><h2>About Myanmar Takraw TV</h2></div><div class="aboutbox"><h2 class="gold">Our Mission</h2><p>MYANMAR TAKRAW TV is a free-to-watch sports streaming platform concept dedicated to Myanmar sepak takraw and chinlone coverage.</p><p>Our goal is to make authorized matches, replays, fixtures and results easy to discover on desktop and mobile devices.</p><h3 class="gold">Broadcasting & Rights</h3><p>Only streams and recordings explicitly authorized by the event organizer and all relevant rights holders may be ingested, recorded, retransmitted or published. Public availability on another platform does not automatically grant reuse rights.</p><p class="tiny">Version 1.0 • Offline demo application</p></div></section>
+<section id="admin" class="page"><div class="section-head"><h2>⚙ Admin Dashboard</h2><span>Local browser storage</span></div>
+ <div class="admin-layout"><aside class="admin-side"><div class="eyebrow">CONTENT MANAGER</div><button class="active" data-admin="matches">Manage Matches</button><button data-admin="analytics">Viewer Analytics</button><button data-admin="settings">Setup Notes</button><p class="tiny">Demo admin area — no production login.</p></aside>
+ <div class="admin-main">
+ <div id="admin-matches"><h3>Add / Update Match</h3><form id="match-form"><div class="formgrid"><div><label>Match title</label><input id="title" required placeholder="Myanmar vs Thailand"></div><div><label>Category</label><select id="category"><option>Sepak Takraw</option><option>Chinlone</option></select></div><div><label>Status</label><select id="status"><option value="live">Live</option><option value="upcoming">Upcoming</option><option value="replay">Replay</option><option value="result">Result</option></select></div><div><label>Date / Time</label><input id="date" placeholder="16 Dec 2026 • 7:00 PM"></div></div><label>Video URL (MP4 or browser-supported stream)</label><input id="video" placeholder="https://example.com/authorized-stream.m3u8"><label>Score / Details</label><input id="details" placeholder="Myanmar 2 - 1 Thailand / Venue"><label>Thumbnail emoji</label><input id="emoji" value="🏐" maxlength="4"><p class="tiny">Use only a stream URL supplied or approved by the broadcaster. HLS playback support varies by browser in this offline starter.</p><button class="btn" type="submit">＋ SAVE MATCH</button></form><div class="section-head"><h3>Saved Matches</h3></div><div id="admin-items"></div></div>
+ <div id="admin-analytics" hidden><h3>Viewer Analytics</h3><div class="grid"><div class="card card-body"><div class="muted">Demo page visits</div><h2 id="visits">0</h2></div><div class="card card-body"><div class="muted">Matches listed</div><h2 id="match-count">0</h2></div><div class="card card-body"><div class="muted">Live streams</div><h2 id="live-count">0</h2></div></div><p class="muted">Offline mode can count visits on this browser only. Real concurrent viewers and website-wide traffic require an online backend and streaming server analytics.</p></div>
+ <div id="admin-settings" hidden><h3>Production setup notes</h3><ol class="muted"><li>Obtain written broadcast and recording rights.</li><li>Use OBS Studio to send an authorized feed to MediaMTX.</li><li>Publish HLS playback URL from your own streaming server/CDN.</li><li>Deploy a backend for secure admin accounts, database and global analytics.</li></ol><p class="tiny">This ZIP runs locally as a static demo. It does not include MediaMTX, OBS ingest, authentication or a production database.</p></div>
+ </div></div>
+</section>
+</main>
+<footer>© <span id="year"></span> MYANMAR TAKRAW TV · FREE TO WATCH · Built for Myanmar Takraw Fans</footer>
+<script>
+const KEY='mttv_matches_v1', VIS='mttv_visits_v1';
+const starter=[
+ {id:1,title:'Myanmar Takraw Highlights',category:'Sepak Takraw',status:'replay',date:'Sample replay • Demo',video:'',details:'Demo content — replace with an authorized replay.',emoji:'🏐'},
+ {id:2,title:'Myanmar Chinlone Showcase',category:'Chinlone',status:'upcoming',date:'Schedule to be announced',video:'',details:'Fixture information coming soon.',emoji:'🤸'}
+];
+let matches=JSON.parse(localStorage.getItem(KEY)||'null')||starter;
+let visits=Number(localStorage.getItem(VIS)||0)+1;localStorage.setItem(VIS,visits);
+const save=()=>localStorage.setItem(KEY,JSON.stringify(matches));
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function showPage(id){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===id));document.querySelectorAll('.navbtn').forEach(b=>b.classList.toggle('active',b.dataset.page===id));render();window.scrollTo({top:0,behavior:'smooth'});}
+document.querySelectorAll('.navbtn').forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.page)));
+function card(m){return `<article class="card"><div class="thumb">${m.status==='live'?'<span class="badge">● LIVE</span>':`<span class="badge goldbadge">${esc(m.status.toUpperCase())}</span>`}${esc(m.emoji||'🏐')}</div><div class="card-body"><h3>${esc(m.title)}</h3><div class="muted">${esc(m.category)} · ${esc(m.date)}</div><p class="muted">${esc(m.details)}</p>${m.video?`<button class="btn secondary" onclick="playMatch(${m.id})">▶ WATCH</button>`:''}</div></article>`}
+function row(m){return `<div class="row"><div><b>${esc(m.title)}</b><div class="muted">${esc(m.category)} · ${esc(m.date)} · ${esc(m.details)}</div></div><span class="gold">${esc(m.status.toUpperCase())}</span></div>`}
+function render(){
+ const live=matches.filter(m=>m.status==='live'),up=matches.filter(m=>m.status==='upcoming'),rep=matches.filter(m=>m.status==='replay'),res=matches.filter(m=>m.status==='result');
+ document.getElementById('home-live').innerHTML=live.length?live.map(card).join(''):'<div class="empty">No live broadcast right now.<br>Check upcoming fixtures or replays.</div>';
+ document.getElementById('home-upcoming').innerHTML=up.length?up.slice(0,3).map(card).join(''):'<div class="empty">No upcoming matches have been added yet.</div>';
+ document.getElementById('live-content').innerHTML=live.length?live.map(m=>`<div class="player"><video id="video-${m.id}" controls playsinline ${m.video?`src="${esc(m.video)}"`:''}></video><div class="player-note"><b>${esc(m.title)}</b> · ${esc(m.category)}<br>${m.video?'If playback fails, check the stream URL and browser HLS support.':'No authorized video URL added yet. Admin can add a broadcaster-approved URL.'}</div></div>`).join('<br>'):'<div class="empty">🔴 No live stream at the moment.</div>';
+ document.getElementById('replay-content').innerHTML=rep.length?rep.map(card).join(''):'<div class="empty">No replays available yet.</div>';
+ document.getElementById('upcoming-content').innerHTML=up.length?up.map(row).join(''):'<div class="empty">No upcoming fixtures.</div>';
+ document.getElementById('results-content').innerHTML=res.length?res.map(row).join(''):'<div class="empty">No results published yet.</div>';
+ document.getElementById('admin-items').innerHTML=matches.length?matches.map(m=>`<div class="admin-item"><div><b>${esc(m.title)}</b><div class="tiny">${esc(m.status)} · ${esc(m.date)}</div></div><button class="danger" onclick="removeMatch(${m.id})">Delete</button></div>`).join(''):'<p class="muted">No matches added.</p>';
+ document.getElementById('visits').textContent=visits;document.getElementById('match-count').textContent=matches.length;document.getElementById('live-count').textContent=live.length;
+}
+function playMatch(id){showPage('live');setTimeout(()=>{const v=document.getElementById('video-'+id);if(v)v.play().catch(()=>{});},100)}
+function removeMatch(id){if(confirm('Delete this match?')){matches=matches.filter(m=>m.id!==id);save();render();}}
+document.getElementById('match-form').addEventListener('submit',e=>{e.preventDefault();matches.unshift({id:Date.now(),title:document.getElementById('title').value,category:document.getElementById('category').value,status:document.getElementById('status').value,date:document.getElementById('date').value||'Date TBA',video:document.getElementById('video').value.trim(),details:document.getElementById('details').value,emoji:document.getElementById('emoji').value||'🏐'});save();e.target.reset();document.getElementById('emoji').value='🏐';render();alert('Match saved in this browser.');});
+document.querySelectorAll('[data-admin]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-admin]').forEach(x=>x.classList.toggle('active',x===b));['matches','analytics','settings'].forEach(k=>document.getElementById('admin-'+k).hidden=k!==b.dataset.admin);}));
+document.getElementById('year').textContent=new Date().getFullYear();render();
+</script>
+</body></html>
