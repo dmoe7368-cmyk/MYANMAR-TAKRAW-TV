@@ -1,0 +1,19 @@
+# MediaMTX starter configuration.
+# Review and secure this configuration before exposing the server to the internet.
+logLevel: info
+
+# RTMP ingest for OBS.
+rtmp: yes
+rtmpAddress: :1935
+
+# HLS output for the website player.
+hls: yes
+hlsAddress: :8888
+
+# Disable unused protocols until needed.
+webrtc: no
+srt: no
+
+paths:
+  takraw-live:
+    source: publisher
